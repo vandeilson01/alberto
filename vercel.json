@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "express",
+  "buildCommand": "pnpm build:vercel",
+  "functions": {
+    "index.ts": {
+      "includeFiles": "public/**"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796390533784,
+      "tag": "0000_charming_agent_zero",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796393877389,
+      "tag": "0001_unit_box_payment_edit",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796820227940,
+      "tag": "0002_sale_cancellation",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796837399683,
+      "tag": "0003_auth_password_and_sale_fee",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796921671149,
+      "tag": "0004_sale_discount",
+      "breakpoints": true
+    }
+  ]
+}
